@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/emirhnnince.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://emirhnnince.dev)
 [![X](https://img.shields.io/badge/@emirhnnince-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/emirhnnince)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mail@emirhanince.tk)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@emirhnnince.dev)
 ![Profile Views](https://komarev.com/ghpvc/?username=emirhnnince&style=for-the-badge&color=6366f1)
 
 </div>
